@@ -1,0 +1,86 @@
+
+        </footer>
+    </div>
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For You 🌼</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 25px;
+            border-radius: 16px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            text-align: center;
+            animation: fadeIn 1.5s ease;
+        }
+
+        h1 {
+            color: #ff6f61;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #444;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .heart {
+            font-size: 30px;
+            margin: 15px 0;
+            animation: beat 1.2s infinite;
+        }
+
+        footer {
+            margin-top: 15px;
+            font-size: 13px;
+            color: #777;
+        }
+
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Hey You 🌸</h1>
+        <div class="heart">💛</div>
+        <p>
+            I just wanted to remind you of something simple but true
+            you matter a lot.
+        </p>
+        <p>
+            Your presence makes things lighter, even on heavy days.
+            You don’t have to be perfect or strong all the time.
+            Just being you is more than enough. vaise toh yeh mai kisi aur din kai liye bna rha tha pr ig abhi tum ghussa hu toh pls im really sorry nd i love u so much nd I’m really sorry if I couldn’t make you feel happy. That wasn’t my intention at all. I care about you, and if you’re not okay, I want to understand rather than pretend everything’s fine.
+        </p>
+        <p>
+            I’m really glad you’re my best friend (ifukuk).
+        </p>
+        <footer>
+  
+</body>
+</html>
